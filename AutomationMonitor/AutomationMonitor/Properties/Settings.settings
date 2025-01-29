@@ -1,0 +1,41 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="AutomationMonitor.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="SelectProfile" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Default\Corp\Work Acceptance</Value>
+    </Setting>
+    <Setting Name="RestartTimeDurationMinues" Type="System.String" Scope="User">
+      <Value Profile="(Default)">-380</Value>
+    </Setting>
+    <Setting Name="LogFile" Type="System.String" Scope="User">
+      <Value Profile="(Default)">ReportsLog</Value>
+    </Setting>
+    <Setting Name="SelectURI" Type="System.String" Scope="User">
+      <Value Profile="(Default)">http://svr26selmid01p:8080</Value>
+    </Setting>
+    <Setting Name="LogFolder" Type="System.String" Scope="User">
+      <Value Profile="(Default)">c:\temp\logs</Value>
+    </Setting>
+    <Setting Name="CSVOutputLocation" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\temp\temp.csv</Value>
+    </Setting>
+    <Setting Name="EmailList" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;timeyer@kvnational.com&lt;/string&gt;
+  &lt;string&gt;agonzalez@kvnational.com&lt;/string&gt;
+  &lt;string&gt;mpastor@kvnational.com&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="EndPause" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="CustomSendSimpleFile" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="CustomSendORENT" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

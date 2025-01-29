@@ -1,0 +1,524 @@
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+c:\users\timadmin\documents\visual studio 2015\Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_C# Projects\Automation Queue Manager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_C# Projects\AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_Master_\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_Master_\V.13\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_Master_\V.41\C#Applications\Console\AutomationQueue_AutomationQueueManager\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_Master_\__New_Envorment__\Console\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\_Master_\__New_Envorment__\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csprojResolveAssemblyReference.cache
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csproj.AssemblyReference.cache
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csproj.CoreCompileInputs.cache
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csproj.CopyComplete
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+D:\master\___Depreciated___\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csproj.AssemblyReference.cache
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.csproj.CoreCompileInputs.cache
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.exe
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\obj\Debug\Automation Queue Manager.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe.config
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.exe
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Automation Queue Manager.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.Agent.Intercept.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Modules.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.SQLite.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\IronPython.Wpf.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.DependencyCollector.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.PerfCounterCollector.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.AI.WindowsServer.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.ApplicationInsights.TraceListener.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Dynamic.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Microsoft.Scripting.Metadata.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Buffers.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Memory.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\obj\Debug\Automati.3DB0851C.Up2Date
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Documents.Rendering.CrystalReports.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\Newtonsoft.Json.dll
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Accounting.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.ClientModel.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Documents.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Documents.Rendering.CrystalReports.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.EntityModel.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Imaging.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.OrderTracking.Workflow.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.ProceedsTracking.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Register.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Reporting.Client.pdb
+D:\Master\KensintonVanguard\AutomationRestarter\Automation Queue Manager\bin\Debug\SoftPro.Select.Client.pdb
