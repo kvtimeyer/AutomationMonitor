@@ -1,17 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\",
+  "WorkspaceRootPath": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|d:\\master\\kensintonvanguard\\automationmonitor\\automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|d:\\master2\\kv-app-automationmonitor-script\\automationmonitor\\automationmonitor\\idleprocesses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\idleprocesses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor.csproj|D:\\Master\\KensintonVanguard\\AutomationMonitor\\automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AutomationMonitor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor.csproj|solutionrelative:automationmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AutomationMonitor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\automationmonitor\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E721B43-B0D7-4F19-B087-2FB874164AA6}|AutomationMonitor\\AutomationMonitor.csproj|solutionrelative:automationmonitor\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,39 +41,99 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\Program.cs",
-              "RelativeDocumentMoniker": "AutomationMonitor\\Program.cs",
-              "ToolTip": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\Program.cs",
-              "RelativeToolTip": "AutomationMonitor\\Program.cs",
-              "ViewState": "AQIAABgAAABAZmZmZmYkwC0AAAAAAAAA",
+              "DocumentIndex": 5,
+              "Title": "Log.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Log.cs",
+              "RelativeDocumentMoniker": "AutomationMonitor\\Log.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Log.cs",
+              "RelativeToolTip": "AutomationMonitor\\Log.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-17T19:45:26.873Z",
+              "WhenOpened": "2025-06-23T16:11:09.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Email.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Email.cs",
+              "RelativeDocumentMoniker": "AutomationMonitor\\Email.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Email.cs",
+              "RelativeToolTip": "AutomationMonitor\\Email.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T16:00:15.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\App.config",
+              "RelativeDocumentMoniker": "AutomationMonitor\\App.config",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\App.config",
+              "RelativeToolTip": "AutomationMonitor\\App.config",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-23T15:58:48.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdleProcesses.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\IdleProcesses.cs",
+              "RelativeDocumentMoniker": "AutomationMonitor\\IdleProcesses.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\IdleProcesses.cs",
+              "RelativeToolTip": "AutomationMonitor\\IdleProcesses.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:30:53.207Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Connection.cs",
+              "RelativeDocumentMoniker": "AutomationMonitor\\Connection.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Connection.cs",
+              "RelativeToolTip": "AutomationMonitor\\Connection.cs",
+              "ViewState": "AgIAAAcAAACwZmZmZuYswAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:31:10.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Program.cs",
+              "RelativeDocumentMoniker": "AutomationMonitor\\Program.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Program.cs",
+              "RelativeToolTip": "AutomationMonitor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T19:45:26.873Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "AutomationMonitor",
-              "DocumentMoniker": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\AutomationMonitor.csproj",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\AutomationMonitor.csproj",
               "RelativeDocumentMoniker": "AutomationMonitor\\AutomationMonitor.csproj",
-              "ToolTip": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\AutomationMonitor.csproj",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\AutomationMonitor.csproj",
               "RelativeToolTip": "AutomationMonitor\\AutomationMonitor.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-01-13T18:21:37.645Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\Program.cs",
+              "DocumentMoniker": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Program.cs",
               "RelativeDocumentMoniker": "AutomationMonitor\\Program.cs",
-              "ToolTip": "D:\\Master\\KensintonVanguard\\AutomationMonitor\\AutomationMonitor\\Program.cs",
+              "ToolTip": "D:\\Master2\\kv-app-automationmonitor-script\\AutomationMonitor\\AutomationMonitor\\Program.cs",
               "RelativeToolTip": "AutomationMonitor\\Program.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAbAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

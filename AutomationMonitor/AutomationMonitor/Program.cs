@@ -11,6 +11,7 @@ using System.Text;
 using System.Configuration;
 using SoftPro.OrderTracking.Client.Orders;
 using System.Collections.Specialized;
+using static SoftPro.Select.Client.Constants.Permissions.Automation;
 
 namespace AutomationMonitor
 {
@@ -28,6 +29,16 @@ namespace AutomationMonitor
                 Log.log("Pulling Process info on Stalled and Errored process");
 
                 ErrorIdleProcesses.GetProcesses();
+
+                //foreach (IProcessInstanceInfo Instance in ErrorIdleProcesses.errorIdleInstances)
+                //{
+
+                //    Console.WriteLine($"{Instance.Process.Name.Replace(",", "")},{Instance.Status.ToString()},{Instance.CreatedOn.AddHours(-5)},{Instance.CreatedBy},{Instance.ContextName},{Instance.Reason.Split('\n')[0]}");
+
+                //}
+
+                //Console.WriteLine("Pause");
+                //Console.ReadLine();
 
                 Log.log("Creating CSV");
 
@@ -51,46 +62,65 @@ namespace AutomationMonitor
                 Email.SendEmail(Properties.Settings.Default.EmailList, body, subject, Properties.Settings.Default.CSVOutputLocation);
 
 
-
                 Log.log("Custom checks:");
                 if (Properties.Settings.Default.CustomSendSimpleFile)
                 {
-                    Log.log("Post Closing automation");
+                    Log.log("Post Closing automation Special Check");
 
-                    List<IProcessInstanceInfo> process = ErrorIdleProcesses.errorInstaces
+                    List<IProcessInstanceInfo> processes = ErrorIdleProcesses.errorInstaces
                         .Where(t => t.Process.Name.ToString().Contains( $"Post Closing - Recording - Add Recordables Required (Escrow)"))
                         .ToList();
 
-                    Log.log($"Has SimpleFile Error: {process.Count}");
+                    Log.log($"Has SimpleFile Error: {processes.Count}");
 
-                    if (process.Count > 0)
+                    if (processes.Count > 0)
                     {
                         StringCollection recipents = new StringCollection();
                         recipents.Add("lcapozzi@kvnational.com");
+                        recipents.Add("timeyer@kvnational.com");
 
-                        Email.SendEmail(recipents, "Warning:\nPost Closing - Recording - Add Recordables Required (Escrow) showing failure.", "RECORABLES AUTOMATION SHOWING FAILURE", null);
+                        string message = @"
+Warning:Post Closing - Recording - Add Recordables Required (Escrow) showing failures. Order numbers:
+";
+
+                        foreach (IProcessInstanceInfo instance in processes) {
+                            message = message + $"\n{instance.ContextName}";
+                        }
+
+                        Email.SendEmail(recipents, message, "RECORABLES AUTOMATION SHOWING FAILURE", null);
                     }
                 }
 
 
                 if (Properties.Settings.Default.CustomSendORENT)
                 {
-                    Log.log("ORENT automation");
+                    Log.log("ORENT automation Special Check");
 
                     StringCollection recipents = new StringCollection();
                     recipents.Add("krizzo@kvnational.com");
                     recipents.Add("mglatthaar@kvnational.com");
+                    recipents.Add("timeyer@kvnational.com");
 
-                    List<IProcessInstanceInfo> process = ErrorIdleProcesses.errorInstaces
-                        .Where(t => t.Process.Name.ToString().Contains($"Orders - Tasks - Add Order Entry ORENT, Back Title Check BTC"))
+                    List<IProcessInstanceInfo> OrentProcesses = ErrorIdleProcesses.errorIdleInstances
+                        .Where(t => t.Process.Name.Contains($"ORENT"))
                         .ToList();
 
-                    Log.log($"Has SimpleFile Error: {process.Count}");
-                    if (process.Count > 0) { Email.SendEmail(recipents, "Warning:\nORENT Automation is showing a failure.", "ORENT EMAIL SHOWING FAILURE", null); }
-                  }
+                    Log.log($"Has ORENT Error: {OrentProcesses.Count}");
+                    if (OrentProcesses.Count > 0) { 
+                        
+                        string message = @"Warning:ORENT Automation is showing failures. Order numbers:";
 
+                        foreach (IProcessInstanceInfo instance in OrentProcesses)
+                        {
+                            message = message + $"\n{instance.ContextName}";
+                        }
 
-                    Log.log("Finished");
+                        Email.SendEmail(recipents, message, "RECORABLES AUTOMATION SHOWING FAILURE", null);
+
+                    }
+                }
+
+                Log.log("Finished");
 
                 // End Pause
                 if (bool.Parse($"{Properties.Settings.Default.EndPause}") == true) { Log.log("EndPause"); System.Threading.Thread.Sleep(1000); Console.ReadLine(); }

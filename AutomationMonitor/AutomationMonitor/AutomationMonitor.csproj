@@ -119,50 +119,46 @@
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="SoftPro.Accounting.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Accounting.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Accounting.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.ClientModel, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.ClientModel.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.ClientModel.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.Documents.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Documents.Client.dll</HintPath>
-    </Reference>
-    <Reference Include="SoftPro.Documents.Rendering.CrystalReports">
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Documents.Rendering.CrystalReports.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Documents.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.EntityModel, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.EntityModel.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.EntityModel.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.Imaging.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Imaging.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Imaging.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.OrderTracking.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.OrderTracking.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.OrderTracking.Client.dll</HintPath>
     </Reference>
-    <Reference Include="SoftPro.OrderTracking.Workflow, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.OrderTracking.Workflow.dll</HintPath>
+    <Reference Include="SoftPro.OrderTracking.Workflow">
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.OrderTracking.Workflow.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.ProceedsTracking.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.ProceedsTracking.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.ProceedsTracking.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.Register.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Register.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Register.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.Reporting.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Reporting.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Reporting.Client.dll</HintPath>
     </Reference>
     <Reference Include="SoftPro.Select.Client, Version=4.3.0.0, Culture=neutral, PublicKeyToken=3834c39820615aaf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\SelectAPI\bin\Debug\SoftPro.Select.Client.dll</HintPath>
+      <HintPath>C:\temp\SDK\4.3.73\SoftPro.Select.Client.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">

@@ -19,9 +19,11 @@ namespace AutomationMonitor
             var now = DateTime.Now;
 
             idleInstances = processMgr.Instances.Where(
-                t => t.Status == ProcessInstanceStatus.Idle && 
-                    t.LastRunOn > now.AddHours(-24)
+                t => t.Status == ProcessInstanceStatus.Idle 
+                && t.LastRunOn < now.AddHours(-24)
             ).ToList();
+
+           
 
             errorInstaces = processMgr.Instances.Where(
                 t => t.Status == ProcessInstanceStatus.Faulted && 
